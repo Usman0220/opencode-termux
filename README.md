@@ -31,3 +31,7 @@ master command
 
 
 pkg update -y && pkg upgrade -y -o Dpkg::Options::="--force-confold" && pkg install -y nodejs python git wget curl && curl -fsSL https://opencode.ai/install | bash && pkg install -y glibc-repo && pkg install -y glibc glibc-runner grun && /data/data/com.termux/files/home/.opencode/bin/opencode --version && echo 'alias opencode="grun /data/data/com.termux/files/home/.opencode/bin/opencode"' >> ~/.bashrc && source ~/.bashrc
+
+
+pkg update -y && pkg upgrade -y -o Dpkg::Options::="--force-confold" && pkg install -y nodejs python git wget curl && curl -fsSL https://opencode.ai/install | bash && pkg install -y glibc-repo && pkg update -y && pkg install -y glibc glibc-runner && /data/data/com.termux/files/home/.opencode/bin/opencode --version && echo 'alias opencode="grun /data/data/com.termux/files/home/.opencode/bin/opencode"' >> ~/.bashrc && source ~/.bashrc
+
