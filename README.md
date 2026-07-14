@@ -26,3 +26,8 @@ OpenCode is a Linux binary linked against `glibc`, which is not natively support
    echo 'alias opencode="grun /data/data/com.termux/files/home/.opencode/bin/opencode"' >> ~/.bashrc
    source ~/.bashrc
    ```
+
+master command 
+
+
+pkg update -y && pkg upgrade -y -o Dpkg::Options::="--force-confold" && pkg install -y nodejs python git wget curl && curl -fsSL https://opencode.ai/install | bash && pkg install -y glibc-repo && pkg install -y glibc glibc-runner grun && /data/data/com.termux/files/home/.opencode/bin/opencode --version && echo 'alias opencode="grun /data/data/com.termux/files/home/.opencode/bin/opencode"' >> ~/.bashrc && source ~/.bashrc
